@@ -1,0 +1,50 @@
+{
+  "category1": [
+    "Loanwords & Leetspeak",
+    { "order": "1", "points": "100", "dailydouble": "no", "answer": "This leetspeak verb meaning 'to thoroughly compromise a system' is widely believed to come from a typo of the word 'own'.", "answer_type": "text", "question": "What is 'pwn'?", "question_type": "text" },
+    { "order": "2", "points": "200", "dailydouble": "no", "answer": "Borrowed from gaming and anime slang, this clipped form of 'newbie' describes an inexperienced user.", "answer_type": "text", "question": "What is 'noob'?", "question_type": "text" },
+    { "order": "3", "points": "300", "dailydouble": "no", "answer": "This word for unsolicited bulk email takes its name from a 1970 Monty Python sketch, not directly from the tinned meat.", "answer_type": "text", "question": "What is 'spam'?", "question_type": "text" },
+    { "order": "4", "points": "400", "dailydouble": "no", "answer": "Hacker slang for a software flaw, this word for 'a small defect' was popularized in computing by Grace Hopper's famous moth.", "answer_type": "text", "question": "What is a 'bug'?", "question_type": "text" },
+    { "order": "5", "points": "500", "dailydouble": "no", "answer": "This word for a network of remotely controlled infected computers blends 'robot' with 'network'.", "answer_type": "text", "question": "What is a 'botnet'?", "question_type": "text" }
+  ],
+  "category2": [
+    "Script & Cipher",
+    { "order": "1", "points": "100", "dailydouble": "no", "answer": "This simple substitution cipher, said to be used by a Roman general, shifts each letter a fixed number of places down the alphabet.", "answer_type": "text", "question": "What is the Caesar cipher?", "question_type": "text" },
+    { "order": "2", "points": "200", "dailydouble": "no", "answer": "This writing system, used for Russian and many Slavic languages, is named for the 9th-century missionary credited with helping create it.", "answer_type": "text", "question": "What is Cyrillic?", "question_type": "text" },
+    { "order": "3", "points": "300", "dailydouble": "no", "answer": "This dot-and-dash telegraph code is still used by amateur radio operators and in emergency SOS signaling today.", "answer_type": "text", "question": "What is Morse code?", "question_type": "text" },
+    { "order": "4", "points": "400", "dailydouble": "no", "answer": "Hex color codes and memory addresses use this base-16 numbering system, whose name combines Greek 'hexa' (six) with Latin 'decem' (ten).", "answer_type": "text", "question": "What is hexadecimal?", "question_type": "text" },
+    { "order": "5", "points": "500", "dailydouble": "no", "answer": "This logographic writing system, used in Chinese and Japanese and historically in Korean, assigns meaning to whole characters rather than individual sounds.", "answer_type": "text", "question": "What are Han characters (Hanzi/Kanji)?", "question_type": "text" }
+  ],
+  "category3": [
+    "Sociolinguistics of Scams",
+    { "order": "1", "points": "100", "dailydouble": "no", "answer": "Phishing emails that warn 'act now or lose your account' are exploiting this persuasion principle built on fear of missing out.", "answer_type": "text", "question": "What is urgency (scarcity)?", "question_type": "text" },
+    { "order": "2", "points": "200", "dailydouble": "no", "answer": "This scam impersonates a trusted senior executive to request a wire transfer, and is named after that very job title.", "answer_type": "text", "question": "What is CEO fraud (Business Email Compromise)?", "question_type": "text" },
+    { "order": "3", "points": "300", "dailydouble": "no", "answer": "Registering lookalike domains like 'g00gle' or 'paypaI' for phishing is an attack named after this common data-entry mistake.", "answer_type": "text", "question": "What is typosquatting?", "question_type": "text" },
+    { "order": "4", "points": "400", "dailydouble": "no", "answer": "This classic advance-fee scam genre is named after the section of the Nigerian criminal code addressing fraud.", "answer_type": "text", "question": "What is 419 fraud (advance-fee fraud)?", "question_type": "text" },
+    { "order": "5", "points": "500", "dailydouble": "yes", "answer": "Social engineers call inventing a false but plausible backstory to extract information this term, borrowed from the theatrical idea of 'playing a part'.", "answer_type": "text", "question": "What is pretexting?", "question_type": "text" }
+  ],
+  "category4": [
+    "False Friends",
+    { "order": "1", "points": "100", "dailydouble": "no", "answer": "This Spanish word looks like the English 'actually' but is a false friend meaning 'currently' instead.", "answer_type": "text", "question": "What is 'actualmente'?", "question_type": "text" },
+    { "order": "2", "points": "200", "dailydouble": "no", "answer": "This German word is a false friend for the English 'gift' — it actually means 'poison'.", "answer_type": "text", "question": "What is 'Gift'?", "question_type": "text" },
+    { "order": "3", "points": "300", "dailydouble": "no", "answer": "In Italian, this word for a temperature is a false friend that looks like the English word for the opposite extreme, 'cold' — it actually means 'hot'.", "answer_type": "text", "question": "What is 'caldo'?", "question_type": "text" },
+    { "order": "4", "points": "400", "dailydouble": "no", "answer": "In French and Spanish, this cognate of the English word 'actual' is a false friend that means 'current' rather than 'real' or 'genuine'.", "answer_type": "text", "question": "What is 'actuel'/'actual'?", "question_type": "text" },
+    { "order": "5", "points": "500", "dailydouble": "no", "answer": "In German, this word looks like the English word for a rodent but actually means 'advice', as in what a trusted mentor gives.", "answer_type": "text", "question": "What is 'Rat'?", "question_type": "text" }
+  ],
+  "category5": [
+    "CyberPolyglots",
+    { "order": "1", "points": "100", "dailydouble": "no", "answer": "The CyberPolyglots Village's mission is to bridge the gap between spoken languages and this broader professional field.", "answer_type": "text", "question": "What is cybersecurity (infosec)?", "question_type": "text" },
+    { "order": "2", "points": "200", "dailydouble": "no", "answer": "You can learn more about the CyberPolyglots community, including this very Jeopardy game, at this '.org' website.", "answer_type": "text", "question": "What is cyberpolyglots.org?", "question_type": "text" },
+    { "order": "3", "points": "300", "dailydouble": "no", "answer": "A 'polyglot' is someone fluent in several of these, the subject this village pairs with cybersecurity.", "answer_type": "text", "question": "What are languages?", "question_type": "text" },
+    { "order": "4", "points": "400", "dailydouble": "no", "answer": "The CyberPolyglot-Games repository also hosts puzzle games themed around malware analysis and localized phishing, alongside a multilingual game about this investigative discipline, abbreviated OSINT.", "answer_type": "text", "question": "What is open-source intelligence?", "question_type": "text" },
+    { "order": "5", "points": "500", "dailydouble": "no", "answer": "This American television trivia format, created in 1964, is the namesake and inspiration for Hacker-Linguistics Jeopardy.", "answer_type": "text", "question": "What is Jeopardy!?", "question_type": "text" }
+  ],
+  "category6": [
+    "Idioms & Exploits",
+    { "order": "1", "points": "100", "dailydouble": "no", "answer": "This idiom for hidden malicious software, named after a Greek myth about a wooden horse, describes a program that looks legitimate but isn't.", "answer_type": "text", "question": "What is a Trojan horse (Trojan)?", "question_type": "text" },
+    { "order": "2", "points": "200", "dailydouble": "no", "answer": "This fraud, spelled with 'ph' instead of 'f' as a nod to 1970s phone hacking, uses fake messages to trick people into revealing sensitive information.", "answer_type": "text", "question": "What is phishing?", "question_type": "text" },
+    { "order": "3", "points": "300", "dailydouble": "no", "answer": "Idioms like 'too good to be true' capture the very human trait that social engineers exploit most often.", "answer_type": "text", "question": "What is trust (gullibility)?", "question_type": "text" },
+    { "order": "4", "points": "400", "dailydouble": "no", "answer": "This idiom describes a vulnerability so obvious it goes unnoticed, exploits that succeed by looking completely normal.", "answer_type": "text", "question": "What is hiding in plain sight?", "question_type": "text" },
+    { "order": "5", "points": "500", "dailydouble": "no", "answer": "Often applied to humans in a security chain, this idiom for the most vulnerable point traces back to a proverb about a metal fastening device.", "answer_type": "text", "question": "What is the weakest link (chain)?", "question_type": "text" }
+  ]
+}
