@@ -6,4 +6,4 @@ Welcome to the Cyberpolyglots Village! We are a community dedicated to bridging 
 - [Multilingual OSINT Puzzles](Multilingual%20OSINT%20Puzzles)
 - [Localized Phishing](Localized%20Phishing)
 - [Malware Analysis](Malware%20Analysis)
-- [Hacker-Linguistics Jeopardy](Hacker-Linguistics%20Jeopardy) — a Jeopardy-style trivia board pairing linguistics with cybersecurity, forked from [endsummercamp/ESC-Jeopardy](https://github.com/endsummercamp/ESC-Jeopardy) (GPL-2.0).
+- [Hacker-Linguistics Jeopardy](https://github.com/basicallyabidoof/Hacker-Linguistics-Jeopardy) — a Jeopardy-style trivia board pairing linguistics with cybersecurity. Lives in its own repo.
